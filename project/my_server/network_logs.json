@@ -1,0 +1,72 @@
+[
+  {
+    "name": "PC0",
+    "type": "PC",
+    "ip": "192.168.1.2",
+    "route_type": "RIP",
+    "timestamp": "2026-01-11 18:02:12"
+  },
+  {
+    "name": "PC2",
+    "type": "PC",
+    "ip": "192.168.1.4",
+    "route_type": "RIP",
+    "timestamp": "2026-01-11 18:02:25"
+  },
+  {
+    "name": "Laptop3",
+    "type": "Laptop",
+    "ip": "192.168.1.34",
+    "route_type": "RIP",
+    "timestamp": "2026-01-11 18:03:01"
+  },
+  {
+    "name": "Printer0",
+    "type": "Printer",
+    "ip": "192.168.1.37",
+    "route_type": "RIP",
+    "timestamp": "2026-01-11 18:03:21"
+  },
+  {
+    "name": "Server1",
+    "type": "Server",
+    "ip": "192.168.1.39",
+    "route_type": "RIP",
+    "timestamp": "2026-01-11 18:03:43"
+  },
+  {
+    "name": "PC3",
+    "type": "PC",
+    "ip": "192.168.2.2",
+    "route_type": "RIP",
+    "timestamp": "2026-01-11 18:04:04"
+  },
+  {
+    "name": "Laptop6",
+    "type": "Laptop",
+    "ip": "192.168.2.4",
+    "route_type": "RIP",
+    "timestamp": "2026-01-11 18:04:18"
+  },
+  {
+    "name": "Printer1",
+    "type": "Printer",
+    "ip": "192.168.2.67",
+    "route_type": "RIP",
+    "timestamp": "2026-01-11 18:04:40"
+  },
+  {
+    "name": "Laptop9",
+    "type": "Laptop",
+    "ip": "192.168.2.37",
+    "route_type": "RIP",
+    "timestamp": "2026-01-11 18:05:15"
+  },
+  {
+    "name": "Printer3",
+    "type": "Printer",
+    "ip": "192.168.2.69",
+    "route_type": "RIP",
+    "timestamp": "2026-01-11 18:05:38"
+  }
+]
